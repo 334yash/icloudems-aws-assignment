@@ -1,0 +1,19 @@
+stages:
+  - lint
+  - build
+  - test
+
+lint:
+  stage: lint
+  script:
+    - echo "Linting files"
+
+build:
+  stage: build
+  script:
+    - echo "Building Docker image"
+
+test:
+  stage: test
+  script:
+    - echo "Running tests"
